@@ -1,4 +1,4 @@
-The **Events** code illustrates how to deal with synchronous and asynchronous events. In particular it illustrates how to use interrupts to capture a user pressing a switch and how tho use the millisecond timer to trigger regular events.
+The [**Events** code](https://github.com/bennthomsen/MSP430G2553-Examples/blob/master/Events/Events.ino) illustrates how to deal with synchronous and asynchronous events. In particular it illustrates how to use interrupts to capture a user pressing a switch and how tho use the millisecond timer to trigger regular events.
 
 An edge interrupt is used to capture the falling or rising edge signal when a switch is pressed. In order to use interrupts the interrupt must first be added to the input pin that you want to observe in Energia this is done using the command below.
 
