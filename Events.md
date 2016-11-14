@@ -1,6 +1,10 @@
 The **Events** code illustrates how to deal with synchronous and asynchronous events. In particular it illustrates how to use interrupts to capture a user pressing a switch and how tho use the millisecond timer to trigger regular events.
 
-An edge interrupt is used to capture the falling and rising edge signal when a switch is pressed.
+An edge interrupt is used to capture the falling and rising edge signal when a switch is pressed. In order to use interrupts the interrupt must first be added to the input pin that you want to observe in Energia this is done using the command below.
+
+``` cpp
+attachInterrupt(S2, falling, FALLING);  // Attach Interrupt to detect falling edge on S2
+```
 The code counts the number of edges (Bounces) that are observed when the switch is pressed and sends this data back
 over the serial port. If switch bounce is not properly dealt with this will result in unexpected operation. e.g. if
 the switch is used to increment a counter then multiple increments may occur with what the user thought was a single
